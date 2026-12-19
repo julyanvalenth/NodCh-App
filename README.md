@@ -4,16 +4,25 @@ Island musik untuk Windows: lagu yang sedang diputar, lirik, timer, dan kalender
 
 ## Pasang
 
-1. Buka [Releases](../../releases/latest) dan unduh `NodCh.exe`.
+1. Buka [Releases](../../releases/latest) dan unduh `NodCh-Setup.exe`.
 2. Klik kanan file-nya, pilih **Properties**, centang **Unblock**, lalu OK. Aplikasi ini belum
    ditandatangani, jadi tanpa langkah ini Windows SmartScreen bisa memberi peringatan.
-3. Simpan di folder yang tetap, misalnya Documents, lalu jalankan. Pertama kali dibuka butuh sekitar
-   10 detik.
+3. Buka file-nya. NodCh terpasang sendiri, lalu muncul di atas layar, di menu Start, dan di desktop.
+
+Kalau NodCh lain sedang berjalan, tutup dulu lewat ikonnya di tray (*Quit NodCh*).
 
 Butuh Windows 10 versi 2004 ke atas atau Windows 11, 64-bit (x64).
 
-Berkas "Source code" di halaman rilis hanya berisi README ini. Zip-nya berisi aplikasi yang sama
-dalam bentuk folder, beserta teks lisensi pihak ketiga.
+Tidak mau memasang? `NodCh.exe` adalah aplikasi yang sama dan langsung jalan, tetapi tidak memperbarui
+diri.
+
+## Perbarui dan hapus
+
+NodCh mengunduh versi baru sendiri dari halaman ini dan memakainya saat dibuka lagi. Bisa dicek
+langsung atau dimatikan di *Settings > General*.
+
+Untuk menghapusnya, buka *Settings Windows > Apps > Installed apps*. Pengaturan NodCh tetap tersimpan
+di `%LOCALAPPDATA%\NodCh`; hapus folder itu kalau tidak dibutuhkan lagi.
 
 ## Pakai
 
